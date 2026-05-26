@@ -34,13 +34,4 @@ The analysis is based on a robust store dataset structured into a Star Schema da
 - **Dynamic Time Filtering:** Built-in slicers enable users to isolate specific date ranges to compare "Total Sales," "Total Profit," and "Total Quantity Sold" across custom comparative periods.
 - **Granular Ledger View:** A dedicated transaction page allows for deep dives into individual order metrics, including Customer ID, applied discounts, and price-per-unit.
 
-## ⚙️ How to Explore This Project
-1. Clone this repository to your local machine.
-2. Ensure you have the latest version of [Power BI Desktop](https://powerbi.microsoft.com/desktop/) installed.
-3. Open the `Sales_Analytics_Dashboard.pbix` file.
-4. Use the custom date slicers on the report pages to interact with the visualizations.
-5. *(Note: Map visualizations are currently disabled to comply with tenant-level security settings regarding third-party geographic data processing, but all core analytical charts remain fully functional).*
-
-## 👨‍💻 Author
-**Ankit**
-*Data Analytics & Business Intelligence Portfolio Project*
+![Project Image](https://github.com/Ankit-Dubey10/Sales-Data-Analysis---PowerBI/blob/main/Screenshot%202026-05-25%20133023.png)
